@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高雄市立楠梓高中 Vibe Coding 作品展</title>
+    <!-- Google Fonts 引入現代字體 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap Icons 引入圖標庫 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- 引入自訂 CSS 樣式表 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 背景裝飾元素，用於增強毛玻璃 (Glassmorphism) 的設計感 -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <header class="hero">
+        <div class="container">
+            <h1 class="hero-title">
+                <span class="gradient-text">楠梓高中114學年度高三數理實驗班</span>
+                <br>
+                人工智慧 Vibe Coding 作品展
+            </h1>
+            <p class="hero-subtitle">探索學生們的創意程式作品，體驗不可思議的 Vibe Coding 魅力。</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- 網格容器：將由 JavaScript 動態寫入卡片資料 -->
+        <section class="gallery">
+            <div id="project-grid" class="project-grid">
+                <!-- Cards will be injected here by script.js -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 高雄市立楠梓高中. All Rights Reserved.</p>
+    </footer>
+
+    <!-- 深淺色切換按鈕 -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="切換深淺色模式" title="切換深淺色模式">
+        <i class="bi bi-sun-fill" id="theme-icon"></i>
+    </button>
+
+    <!-- 引入自訂 JavaScript 動態渲染資料 -->
+    <script src="script.js"></script>
+</body>
+
+</html>
